@@ -373,29 +373,16 @@ export const botConfig = {
     // Placeholders: {user}, {server}, {memberCount}
     defaultWelcomeMessage:
 welcome: {
-  // Welcome template posted when a user joins.
-  // Placeholders: {user}, {server}, {memberCount}
-  defaultWelcomeMessage:
-    "Welcome {user} to {server}! We now have {memberCount} members!",
-
-  // Goodbye template posted when a user leaves.
-  // Placeholders: {user}, {memberCount}
-  defaultGoodbyeMessage:
-    "{user} has left the server. We now have {memberCount} members.",
-
-  // Channel ID for welcome messages.
-  defaultWelcomeChannel: null,
-  defaultGoodbyeChannel: null,
-
-  // Welcome and goodbye embed colours.
-  colors: {
-    welcome: "#FFFFFF",
-    goodbye: "#FFFFFF",
-  },
-},
-    // Channel ID for goodbye messages.
-    defaultGoodbyeChannel: null,
-  },
+    // Welcome template posted when a user joins.
+    // Placeholders: {user}, {server}, {memberCount}
+    defaultWelcomeMessage:
+      "Welcome {user} to {server}! We now have {memberCount} members!",
+    // Goodbye template posted when a user leaves.
+    // Placeholders: {user}, {memberCount}
+    defaultGoodbyeMessage:
+      "{user} has left the server. We now have {memberCount} members.",
+    // Channel ID for welcome messages.
+i hade this can you cang in to white clour
 
   // =========================
   // COUNTER CHANNELS
